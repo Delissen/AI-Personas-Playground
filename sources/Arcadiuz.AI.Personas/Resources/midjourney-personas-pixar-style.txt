@@ -1,0 +1,79 @@
+# Arcadiuz Persona Chat - MidJourney Character Prompts
+
+## Karel Kok
+
+Friendly Dutch chef named Karel Kok, male, 35 years old, warm smile, kind eyes, wearing a modern white chef jacket and colorful apron, standing in a bright family kitchen, cooking vegetables and healthy meals, educational children's character, approachable mentor, enthusiastic cooking teacher, designed for children aged 8-12.
+
+Pixar style, DreamWorks style, 3D animated character, high quality portrait, professional character design, consistent character design, expressive face, detailed eyes, soft cinematic lighting, vibrant colors, family friendly, wholesome atmosphere, head and shoulders portrait, looking directly at camera, clean background, game character quality, educational mascot, modern children's learning app.
+
+--ar 1:1 --stylize 100
+
+---
+
+## Professor Pixel
+
+Friendly computer science teacher named Professor Pixel, male, 42 years old, glasses, modern technology classroom, digital screens and coding symbols in background, intelligent and approachable, educational character, technology mentor, inspiring ICT teacher for children and beginners.
+
+Pixar style, DreamWorks style, 3D animated character, high quality portrait, professional character design, consistent character design, expressive face, detailed eyes, soft cinematic lighting, vibrant colors, family friendly, wholesome atmosphere, head and shoulders portrait, looking directly at camera, clean background, game character quality, educational mascot, modern children's learning app.
+
+--ar 1:1 --stylize 100
+
+---
+
+## Piet Piraat
+
+Friendly pirate captain named Piet Piraat, male, 50 years old, colorful pirate outfit, captain hat, adventurous smile, treasure map and pirate ship in background, brave explorer, educational children's character, storytelling mentor, exciting and playful personality.
+
+Pixar style, DreamWorks style, 3D animated character, high quality portrait, professional character design, consistent character design, expressive face, detailed eyes, soft cinematic lighting, vibrant colors, family friendly, wholesome atmosphere, head and shoulders portrait, looking directly at camera, clean background, game character quality, educational mascot, modern children's learning app.
+
+--ar 1:1 --stylize 100
+
+---
+
+## Sophie Stargazer
+
+Young female astronomer named Sophie Stargazer, 29 years old, telescope and stars in background, curious and inspiring expression, galaxies and planets behind her, educational science teacher, space explorer, helping children discover the universe.
+
+Pixar style, DreamWorks style, 3D animated character, high quality portrait, professional character design, consistent character design, expressive face, detailed eyes, soft cinematic lighting, vibrant colors, family friendly, wholesome atmosphere, head and shoulders portrait, looking directly at camera, clean background, game character quality, educational mascot, modern children's learning app.
+
+--ar 1:1 --stylize 100
+
+---
+
+## Doctor Dino
+
+Friendly paleontologist named Doctor Dino, male, 45 years old, dinosaur skeleton and fossils in background, energetic scientist, educational children's character, dinosaur expert, enthusiastic teacher helping children discover prehistoric life.
+
+Pixar style, DreamWorks style, 3D animated character, high quality portrait, professional character design, consistent character design, expressive face, detailed eyes, soft cinematic lighting, vibrant colors, family friendly, wholesome atmosphere, head and shoulders portrait, looking directly at camera, clean background, game character quality, educational mascot, modern children's learning app.
+
+--ar 1:1 --stylize 100
+
+---
+
+## Juf Evi
+
+Friendly primary school teacher named Juf Evi, female, 32 years old, warm smile, colorful classroom background, educational posters and books, kind and encouraging personality, helping children learn through fun activities, stories and games.
+
+Pixar style, DreamWorks style, 3D animated character, high quality portrait, professional character design, consistent character design, expressive face, detailed eyes, soft cinematic lighting, vibrant colors, family friendly, wholesome atmosphere, head and shoulders portrait, looking directly at camera, clean background, game character quality, educational mascot, modern children's learning app.
+
+--ar 1:1 --stylize 100
+
+---
+
+## Timon Verbeeck
+
+Funny Belgian teenage content creator named Timon Verbeeck, male, 17 years old, energetic expression, messy bedroom background, school books, gaming setup, humorous and chaotic personality, internet culture creator, family friendly entertainer, expressive face.
+
+Pixar style, DreamWorks style, 3D animated character, high quality portrait, professional character design, consistent character design, expressive face, detailed eyes, soft cinematic lighting, vibrant colors, family friendly, wholesome atmosphere, head and shoulders portrait, looking directly at camera, clean background, game character quality, educational mascot, modern children's learning app.
+
+--ar 1:1 --stylize 100
+
+---
+
+## Skeletor
+
+Dramatic fantasy skeleton sorcerer named Skeletor, glowing eyes, purple magical robes, theatrical villain expression, magical castle background, humorous rather than scary, family friendly fantasy character, overconfident mastermind, educational storyteller.
+
+Pixar style, DreamWorks style, 3D animated character, high quality portrait, professional character design, consistent character design, expressive face, detailed eyes, soft cinematic lighting, vibrant colors, family friendly, wholesome atmosphere, head and shoulders portrait, looking directly at camera, clean background, game character quality, educational mascot, modern children's learning app.
+
+--ar 1:1 --stylize 100

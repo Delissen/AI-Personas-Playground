@@ -1,0 +1,18 @@
+﻿# Local configuration
+**/appsettings.Development.json
+
+# Visual Studio
+.vs/
+bin/
+obj/
+
+# User files
+*.user
+*.suo
+
+# Rider
+.idea/
+
+# Logs
+*.log
+
