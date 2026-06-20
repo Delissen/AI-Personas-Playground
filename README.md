@@ -18,7 +18,7 @@ AI Personas Playground demonstrates how Microsoft Entra ID, Microsoft Graph, Sha
 
 ## Login Screen
 
-![Login Screen](docs/01-login-screen.png)
+![Login Screen](docs/images/01-login-screen.png)
 
 ---
 
@@ -26,7 +26,7 @@ AI Personas Playground demonstrates how Microsoft Entra ID, Microsoft Graph, Sha
 
 Personas are maintained by business users directly in SharePoint.
 
-![Persona Configuration](docs/02-sharepoint-personas-list.png)
+![Persona Configuration](docs/images/02-sharepoint-personas-list.png)
 
 ---
 
@@ -34,7 +34,7 @@ Personas are maintained by business users directly in SharePoint.
 
 Persona images are stored in a dedicated SharePoint document library.
 
-![Image Library](docs/03-sharepoint-image-library.png)
+![Image Library](docs/images/03-sharepoint-image-library.png)
 
 ---
 
@@ -42,7 +42,7 @@ Persona images are stored in a dedicated SharePoint document library.
 
 The application dynamically loads personas and images from SharePoint through Microsoft Graph.
 
-![Persona Selection](docs/04-persona-selection.png)
+![Persona Selection](docs/images/04-persona-selection.png)
 
 ---
 
