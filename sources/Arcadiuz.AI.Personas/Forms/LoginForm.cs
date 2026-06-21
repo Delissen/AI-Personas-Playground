@@ -33,8 +33,16 @@ namespace Arcadiuz.AI.Personas.Forms
                 UserSession session =
                     await authService.LoginAsync();
 
+                //Get the user name from the session and display it in the status label
+                GraphService graphService =
+                    new GraphService(session);
+
+                session =
+                    await graphService.GetCurrentUserAsync();
+
+
                 lblStatus.Text =  
-                    $"Welcome {session.UserName}";
+                    $"Welcome {session.FirstName}";
 
                 await Task.Delay(2000);
 

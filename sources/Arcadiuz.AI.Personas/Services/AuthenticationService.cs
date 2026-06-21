@@ -44,8 +44,10 @@ namespace Arcadiuz.AI.Personas.Services
             return new UserSession
             {
                 AccessToken = result.AccessToken,
+                DisplayName = result.Account?.Username ?? string.Empty,
                 UserName = result.Account?.Username ?? string.Empty,
                 EmailAddress = result.Account?.Username ?? string.Empty
+
             };
         }
     }

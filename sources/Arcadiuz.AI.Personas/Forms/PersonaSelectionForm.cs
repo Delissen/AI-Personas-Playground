@@ -154,6 +154,8 @@ namespace Arcadiuz.AI.Personas.Forms
                 FlatStyle = FlatStyle.Flat
             };
 
+            btnChat.Click += BtnChat_Click;
+
             panel.Controls.Add(lblName);
             panel.Controls.Add(picPersona);
             panel.Controls.Add(lblRole);
@@ -161,6 +163,27 @@ namespace Arcadiuz.AI.Personas.Forms
 
             flpPersonas.Controls.Add(panel);
         }
+
+        /// <summary>
+        /// Opens the ChatForm for the selected persona when the "Chat" button is clicked and
+        /// displays them on the screen.
+        /// </summary>
+        private void BtnChat_Click(object? sender, EventArgs e)
+        {
+            if (sender is not Button button)
+                return;
+
+            if (button.Tag is not Persona persona)
+                return;
+
+            ChatForm chatForm =
+                new ChatForm(
+                    _session,
+                    persona);
+
+            chatForm.ShowDialog();
+        }
+
 
         /// <summary>
         /// Loads all personas from SharePoint and
