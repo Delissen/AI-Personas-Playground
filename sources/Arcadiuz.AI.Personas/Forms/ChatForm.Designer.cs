@@ -30,20 +30,24 @@
         {
             splitContainerChat = new SplitContainer();
             pnlPersona = new Panel();
-            txtDescription = new TextBox();
             lblRole = new Label();
             lblName = new Label();
             picPersona = new PictureBox();
+            pnlChat = new Panel();
+            rtbChat = new RichTextBox();
+            pnlChatHeader = new Panel();
+            lblLanguageSelect = new Label();
             pnlInput = new Panel();
             btnSend = new Button();
             txtMessage = new TextBox();
-            rtbChat = new RichTextBox();
             ((System.ComponentModel.ISupportInitialize)splitContainerChat).BeginInit();
             splitContainerChat.Panel1.SuspendLayout();
             splitContainerChat.Panel2.SuspendLayout();
             splitContainerChat.SuspendLayout();
             pnlPersona.SuspendLayout();
             ((System.ComponentModel.ISupportInitialize)picPersona).BeginInit();
+            pnlChat.SuspendLayout();
+            pnlChatHeader.SuspendLayout();
             pnlInput.SuspendLayout();
             SuspendLayout();
             // 
@@ -60,8 +64,9 @@
             // 
             // splitContainerChat.Panel2
             // 
+            splitContainerChat.Panel2.Controls.Add(pnlChat);
+            splitContainerChat.Panel2.Controls.Add(pnlChatHeader);
             splitContainerChat.Panel2.Controls.Add(pnlInput);
-            splitContainerChat.Panel2.Controls.Add(rtbChat);
             splitContainerChat.Size = new Size(1282, 903);
             splitContainerChat.SplitterDistance = 320;
             splitContainerChat.TabIndex = 0;
@@ -70,7 +75,6 @@
             // 
             pnlPersona.BackColor = Color.White;
             pnlPersona.BorderStyle = BorderStyle.FixedSingle;
-            pnlPersona.Controls.Add(txtDescription);
             pnlPersona.Controls.Add(lblRole);
             pnlPersona.Controls.Add(lblName);
             pnlPersona.Controls.Add(picPersona);
@@ -81,23 +85,11 @@
             pnlPersona.Size = new Size(320, 903);
             pnlPersona.TabIndex = 0;
             // 
-            // txtDescription
-            // 
-            txtDescription.BackColor = Color.White;
-            txtDescription.BorderStyle = BorderStyle.None;
-            txtDescription.Location = new Point(13, 381);
-            txtDescription.Multiline = true;
-            txtDescription.Name = "txtDescription";
-            txtDescription.ReadOnly = true;
-            txtDescription.ScrollBars = ScrollBars.Vertical;
-            txtDescription.Size = new Size(247, 245);
-            txtDescription.TabIndex = 3;
-            // 
             // lblRole
             // 
             lblRole.Font = new Font("Segoe UI", 10F, FontStyle.Regular, GraphicsUnit.Point, 0);
             lblRole.ForeColor = SystemColors.GrayText;
-            lblRole.Location = new Point(10, 337);
+            lblRole.Location = new Point(12, 351);
             lblRole.Name = "lblRole";
             lblRole.Size = new Size(280, 32);
             lblRole.TabIndex = 2;
@@ -107,7 +99,7 @@
             // lblName
             // 
             lblName.Font = new Font("Segoe UI", 14F, FontStyle.Bold, GraphicsUnit.Point, 0);
-            lblName.Location = new Point(12, 292);
+            lblName.Location = new Point(21, 310);
             lblName.Name = "lblName";
             lblName.Size = new Size(280, 32);
             lblName.TabIndex = 1;
@@ -116,12 +108,54 @@
             // 
             // picPersona
             // 
-            picPersona.Location = new Point(10, 20);
+            picPersona.Location = new Point(15, 13);
             picPersona.Name = "picPersona";
-            picPersona.Size = new Size(250, 250);
+            picPersona.Size = new Size(290, 290);
             picPersona.SizeMode = PictureBoxSizeMode.Zoom;
             picPersona.TabIndex = 0;
             picPersona.TabStop = false;
+            // 
+            // pnlChat
+            // 
+            pnlChat.AutoSize = true;
+            pnlChat.Controls.Add(rtbChat);
+            pnlChat.Dock = DockStyle.Fill;
+            pnlChat.Location = new Point(0, 40);
+            pnlChat.Name = "pnlChat";
+            pnlChat.Size = new Size(958, 783);
+            pnlChat.TabIndex = 5;
+            // 
+            // rtbChat
+            // 
+            rtbChat.BackColor = Color.White;
+            rtbChat.BorderStyle = BorderStyle.FixedSingle;
+            rtbChat.Dock = DockStyle.Fill;
+            rtbChat.Font = new Font("Segoe UI", 10F);
+            rtbChat.Location = new Point(0, 0);
+            rtbChat.Name = "rtbChat";
+            rtbChat.ReadOnly = true;
+            rtbChat.Size = new Size(958, 783);
+            rtbChat.TabIndex = 0;
+            rtbChat.Text = "";
+            // 
+            // pnlChatHeader
+            // 
+            pnlChatHeader.Controls.Add(lblLanguageSelect);
+            pnlChatHeader.Dock = DockStyle.Top;
+            pnlChatHeader.Location = new Point(0, 0);
+            pnlChatHeader.Name = "pnlChatHeader";
+            pnlChatHeader.Size = new Size(958, 40);
+            pnlChatHeader.TabIndex = 4;
+            // 
+            // lblLanguageSelect
+            // 
+            lblLanguageSelect.AutoSize = true;
+            lblLanguageSelect.ForeColor = Color.DimGray;
+            lblLanguageSelect.Location = new Point(4, 11);
+            lblLanguageSelect.Name = "lblLanguageSelect";
+            lblLanguageSelect.Size = new Size(74, 20);
+            lblLanguageSelect.TabIndex = 3;
+            lblLanguageSelect.Text = "Language";
             // 
             // pnlInput
             // 
@@ -142,6 +176,7 @@
             btnSend.TabIndex = 1;
             btnSend.Text = "Send";
             btnSend.UseVisualStyleBackColor = true;
+            btnSend.Click += btnSend_Click;
             // 
             // txtMessage
             // 
@@ -152,21 +187,9 @@
             txtMessage.Size = new Size(790, 50);
             txtMessage.TabIndex = 0;
             // 
-            // rtbChat
-            // 
-            rtbChat.BackColor = Color.White;
-            rtbChat.BorderStyle = BorderStyle.FixedSingle;
-            rtbChat.Dock = DockStyle.Fill;
-            rtbChat.Font = new Font("Segoe UI", 10F);
-            rtbChat.Location = new Point(0, 0);
-            rtbChat.Name = "rtbChat";
-            rtbChat.ReadOnly = true;
-            rtbChat.Size = new Size(958, 903);
-            rtbChat.TabIndex = 0;
-            rtbChat.Text = "";
-            // 
             // ChatForm
             // 
+            AcceptButton = btnSend;
             AutoScaleDimensions = new SizeF(8F, 20F);
             AutoScaleMode = AutoScaleMode.Font;
             BackColor = Color.WhiteSmoke;
@@ -176,13 +199,17 @@
             Name = "ChatForm";
             StartPosition = FormStartPosition.CenterScreen;
             Text = "ChatForm";
+            Load += ChatForm_Load;
             splitContainerChat.Panel1.ResumeLayout(false);
             splitContainerChat.Panel2.ResumeLayout(false);
+            splitContainerChat.Panel2.PerformLayout();
             ((System.ComponentModel.ISupportInitialize)splitContainerChat).EndInit();
             splitContainerChat.ResumeLayout(false);
             pnlPersona.ResumeLayout(false);
-            pnlPersona.PerformLayout();
             ((System.ComponentModel.ISupportInitialize)picPersona).EndInit();
+            pnlChat.ResumeLayout(false);
+            pnlChatHeader.ResumeLayout(false);
+            pnlChatHeader.PerformLayout();
             pnlInput.ResumeLayout(false);
             pnlInput.PerformLayout();
             ResumeLayout(false);
@@ -194,11 +221,13 @@
         private Panel pnlPersona;
         private Label lblName;
         private PictureBox picPersona;
-        private TextBox txtDescription;
         private Label lblRole;
         private Panel pnlInput;
         private RichTextBox rtbChat;
         private Button btnSend;
         private TextBox txtMessage;
+        private Label lblLanguageSelect;
+        private Panel pnlChatHeader;
+        private Panel pnlChat;
     }
 }

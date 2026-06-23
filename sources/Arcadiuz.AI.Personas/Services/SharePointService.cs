@@ -114,11 +114,11 @@ namespace Arcadiuz.AI.Personas.Services
                         Personality = GetStringValue(fields, "Personality"),
                         Goal = GetStringValue(fields, "Goal"),
                         Audience = GetStringValue(fields, "Audience"),
-                        WelcomeMessage = GetStringValue(fields, "WelcomeMessage"),
                         PersonalInstructions = GetStringValue(fields, "PersonalInstructions"),
                         ImageFile = GetStringValue(fields, "ImageFile"),
                         Active = GetBooleanValue(fields, "Active"),
-                        SortOrder = GetIntValue(fields, "Sortorder")
+                        SortOrder = GetIntValue(fields, "Sortorder"),
+                        Language = GetStringValue(fields, "Language")
                     };
 
                 personas.Add(persona);

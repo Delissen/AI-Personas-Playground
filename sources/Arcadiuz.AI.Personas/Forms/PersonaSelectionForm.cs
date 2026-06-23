@@ -2,16 +2,29 @@
 using Arcadiuz.AI.Personas.Services;
 using System;
 using System.Collections.Generic;
-using System.ComponentModel;
-using System.Data;
 using System.Diagnostics;
 using System.Drawing;
-using System.Text;
 using System.Windows.Forms;
 
 namespace Arcadiuz.AI.Personas.Forms
 {
-
+    /// <summary>
+    /// Arcadiuz AI Personas Playground
+    ///
+    /// Author: Maarten Delissen
+    /// Senior Microsoft 365 Consultant
+    ///
+    /// Persona selection screen responsible for:
+    /// - Loading personas from SharePoint
+    /// - Displaying persona cards
+    /// - Loading persona images
+    /// - Starting chat sessions
+    ///
+    /// This screen acts as the central hub between
+    /// authentication and the AI chat experience.
+    ///
+    /// Created as part of the Arcadiuz AI Personas Playground.
+    /// </summary>
     public partial class PersonaSelectionForm : Form
     {
         private readonly UserSession _session;
@@ -28,9 +41,14 @@ namespace Arcadiuz.AI.Personas.Forms
         {
             InitializeComponent();
 
-            this.BackColor = Color.FromArgb(245, 247, 250);
+            this.BackColor = 
+                Color.FromArgb(
+                          245,
+                          247,
+                          250);
 
             _session = session;
+
             lblUser.Text =
                 $"Connected as {_session.UserName}";
 
@@ -38,8 +56,17 @@ namespace Arcadiuz.AI.Personas.Forms
                 new SharePointService(
                     ConfigurationService.Settings,
                     session);
-
         }
+
+        /// <summary>
+        /// Triggered when the form is shown.
+        /// Loads all available personas.
+        /// </summary>
+        private async void PersonaSelectionForm_Load(object sender, EventArgs e)
+        {
+            await LoadPersonasAsync();
+        }
+
 
         /// <summary>
         /// Loads all personas from SharePoint and
@@ -53,7 +80,10 @@ namespace Arcadiuz.AI.Personas.Forms
 
                 List<Persona> personas =
                     await _sharePointService.GetPersonasAsync();
-
+                
+                Debug.WriteLine(
+                    $"Loading {personas.Count} personas.");
+                
                 foreach (Persona persona in personas)
                 {
                     await CreatePersonaCardAsync(persona);
@@ -61,17 +91,14 @@ namespace Arcadiuz.AI.Personas.Forms
 
                 lblStatus.Text =
                     $"{personas.Count} personas loaded from SharePoint";
+
+               
             }
             catch (Exception ex)
             {
                 lblStatus.Text =
                     $"Error loading personas: {ex.Message}";
             }
-        }
-
-        private async void PersonaSelectionForm_Load(object sender, EventArgs e)
-        {
-            await LoadPersonasAsync();
         }
 
 
@@ -154,6 +181,8 @@ namespace Arcadiuz.AI.Personas.Forms
                 FlatStyle = FlatStyle.Flat
             };
 
+            btnChat.FlatAppearance.BorderSize = 0;
+            btnChat.Cursor = Cursors.Hand;
             btnChat.Click += BtnChat_Click;
 
             panel.Controls.Add(lblName);
@@ -191,14 +220,26 @@ namespace Arcadiuz.AI.Personas.Forms
         /// </summary>
         private async void btnRefresh_Click(object sender, EventArgs e)
         {
-            flpPersonas.Controls.Clear();
+            try
+            {
+                btnRefresh.Enabled = false;
+                flpPersonas.Controls.Clear();
 
-            await LoadPersonasAsync();
+                await LoadPersonasAsync();
+            }
+            catch (Exception ex)
+            {
+                lblStatus.Text =
+                    $"Error refreshing personas: {ex.Message}";
+            }
+            finally
+            { 
+                btnRefresh.Enabled = true;
+            }
         }
 
         /// <summary>
-        /// Closes the application and ends
-        /// the current user session.
+        /// Closes the application.
         /// </summary>
         private void btnLogout_Click(object sender, EventArgs e)
         {
